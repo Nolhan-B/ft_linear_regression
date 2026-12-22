@@ -1,0 +1,30 @@
+{
+  "section": "42",
+  "period": "2026-12",
+  "stack": [
+    "Python"
+  ],
+  "tags": [
+    "ia"
+  ],
+  "fr": {
+    "context": "42",
+    "tagline": "Prédire le prix d'une voiture, sans librairie de machine learning.",
+    "description": "Une régression linéaire entraînée par descente de gradient, écrite à la main, pour estimer un prix à partir du kilométrage.",
+    "highlights": [
+      "Descente de gradient et normalisation des données",
+      "Mesure de la précision : RMSE, MAE et R²",
+      "Affichage des données et de la droite obtenue"
+    ]
+  },
+  "en": {
+    "context": "42",
+    "tagline": "Predicting the price of a car, without any machine learning library.",
+    "description": "A linear regression trained by gradient descent, written by hand, to estimate a price from the mileage.",
+    "highlights": [
+      "Gradient descent and data normalization",
+      "Precision measured with RMSE, MAE and R²",
+      "Plot of the data and the resulting line"
+    ]
+  }
+}
